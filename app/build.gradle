@@ -1,0 +1,21 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.pythosx.taskmitra'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.pythosx.taskmitra'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '1.0'
+    }
+}
+
+dependencies {
+    implementation 'com.alphacephei:vosk-android:0.3.75'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+}
